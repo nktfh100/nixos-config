@@ -166,7 +166,6 @@ in
   services.gnome.gnome-keyring.enable = true;
   programs.dank-calendar = {
     enable = true;
-    quickshell.package = unstable.quickshell;
     systemd.enable = true;
   };
   environment.systemPackages = [

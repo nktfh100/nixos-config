@@ -1,5 +1,6 @@
 {
   pkgs,
+  lib,
   config,
   unstable,
   ...
@@ -162,6 +163,11 @@
     "SOPS_AGE_KEY_FILE" = "${config.users.users.nktfh100.home}/.age/key.txt";
     "CLAUDE_CODE_NO_FLICKER" = "1";
   };
+
+  environment.etc."tmpfiles.d/tmp.conf".text = lib.mkForce ''
+    Q /tmp 1777 root root 1d
+    q /var/tmp 1777 root root 30d
+  '';
 
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;

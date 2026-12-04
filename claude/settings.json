@@ -15,9 +15,9 @@
     "lua-lsp@claude-plugins-official": true,
     "claude-code-wakatime@wakatime": true,
     "claude-hud@claude-hud": true,
-    "superpowers@superpowers-marketplace": true,
     "dev-browser@dev-browser-marketplace": true,
-    "cc-stretch@cc-stretch": true
+    "cc-stretch@cc-stretch": false,
+    "ste-prompt@menonlab": true
   },
   "extraKnownMarketplaces": {
     "wakatime": {
@@ -38,12 +38,6 @@
         "repo": "jarrodwatts/claude-hud"
       }
     },
-    "superpowers-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "obra/superpowers-marketplace"
-      }
-    },
     "dev-browser-marketplace": {
       "source": {
         "source": "github",
@@ -55,11 +49,17 @@
         "source": "github",
         "repo": "pro-vi/cc-stretch"
       }
+    },
+    "menonlab": {
+      "source": {
+        "source": "github",
+        "repo": "menonpg/ste-prompt"
+      }
     }
   },
   "effortLevel": "high",
   "enableArtifact": false,
-  "outputStyle": "Concise",
+  "outputStyle": "Simplified Technical English",
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,

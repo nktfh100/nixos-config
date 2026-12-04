@@ -45,7 +45,7 @@
     # nixfmt-classic
 
     # JS/TS
-    nodejs_24
+    nodejs_26
     yarn
 
     # Python
@@ -95,6 +95,7 @@
 
   home.file = {
     ".claude/plugins/claude-hud/config.json".source = ./claude/claude-hud.json;
+    ".claude/output-styles/ste.md".source = ./ai/output-styles/ste.md;
   };
 
   # Auto-delete trash items older than 3 days
@@ -118,6 +119,7 @@
       dcd = "docker compose down";
       dcsa = "docker stop $(docker ps -a -q)";
       dc = "docker compose";
+      cc = "claude";
     };
     bashrcExtra = ''
       nix-rebuild() {
